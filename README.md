@@ -1,27 +1,46 @@
-# PettrackFront
+# Sistema de Registro de Mascotas - Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.4.
+Aplicación frontend del sistema de **Registro de Mascotas**.
 
-## Development server
+## Descripción
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Este sistema permite registrar propietarios y sus mascotas, así como consultar y gestionar la información asociada para su identificación y control.
 
-## Code scaffolding
+## Funcionalidades principales
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Registro de propietarios
+- Registro de mascotas
+- Consulta de información de mascotas
+- Asociación de mascotas con sus propietarios
 
-## Build
+## Requisitos previos
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Antes de iniciar, asegúrate de tener instalado:
 
-## Running unit tests
+- Node.js
+- npm
+- Angular CLI
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Instalación
 
-## Running end-to-end tests
+```bash
+npm install
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Configuración
 
-## Further help
+Configura las variables y entornos necesarios en los archivos de ambiente del proyecto según corresponda.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Ejecución del proyecto
+
+### Modo desarrollo
+
+```bash
+ng serve
+```
+
+### Modo producción
+
+```bash
+ng build
+```
